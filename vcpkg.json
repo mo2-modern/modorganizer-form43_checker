@@ -9,7 +9,7 @@
     "default-registry": {
       "kind": "git",
       "repository": "https://github.com/mo2-modern/vcpkg-registry",
-      "baseline": "c55e3ab33eb170aefb1904ded8809cb88df6bb48"
+      "baseline": "1316300c059f9dc6eddbdd19c57d3415a1779fee"
     }
   }
 }
